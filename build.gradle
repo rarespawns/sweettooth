@@ -26,7 +26,8 @@ sourceSets.main.resources {
 }
 
 repositories {
-    // Add here additional repositories if required by some of the dependencies below.
+    maven("https://maven.createmod.net") // Create, Ponder, Flywheel
+    maven("https://maven.ithundxr.dev/mirror") // Registrate
 }
 
 base {
@@ -125,6 +126,10 @@ dependencies {
     // For more info:
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
+
+    
+
+
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -141,6 +146,11 @@ tasks.withType(ProcessResources).configureEach {
             mod_name               : mod_name,
             mod_license            : mod_license,
             mod_version            : mod_version,
+            create_version         : create_version,
+            create_version_range   : create_version_range,
+            ponder_version         : ponder_version,
+            flywheel_version       : flywheel_version,
+            registrate_version     : registrate_version,
     ]
     inputs.properties replaceProperties
 
@@ -169,6 +179,11 @@ tasks.withType(JavaCompile).configureEach {
 
 // IDEA no longer automatically downloads sources/javadoc jars for dependencies, so we need to explicitly enable the behavior.
 idea {
+    project {
+        runs {
+            useArgsFile = false
+        }
+    }
     module {
         downloadSources = true
         downloadJavadoc = true

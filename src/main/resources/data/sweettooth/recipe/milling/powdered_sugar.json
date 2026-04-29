@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "processing_time": 5,
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettooth:powder_sugar"
+    }
+  ]
+}

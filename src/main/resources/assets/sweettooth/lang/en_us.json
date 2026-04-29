@@ -1,0 +1,17 @@
+{
+  "item.sweettooth.powder_sugar": "Confectioner's Sugar",
+  "item.sweettooth.wax_paper": "Wax Paper",
+  "item.sweettooth.citric_acid": "Citric Acid",
+
+  "block.sweettooth.sugar_cube": "Sugar Cube",
+
+  "creativetab.sweettooth.sweet_tooth_tab": "Create: Sweet Tooth",
+
+  "examplemod.configuration.title": "Create: Sweet Tooth Configs",
+  "examplemod.configuration.section.examplemod.common.toml": "Create: Sweet Tooth Configs",
+  "examplemod.configuration.section.examplemod.common.toml.title": "Create: Sweet Tooth Configs",
+  "examplemod.configuration.items": "Item List",
+  "examplemod.configuration.logDirtBlock": "Log Dirt Block",
+  "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "examplemod.configuration.magicNumber": "Magic Number"
+}

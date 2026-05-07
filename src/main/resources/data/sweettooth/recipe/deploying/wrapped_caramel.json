@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "sweettooth:caramel"
+    },
+    {
+      "item": "sweettooth:wax_paper"
+    }
+  ],
+  "results": [
+    {
+      "id": "sweettooth:wrapped_caramel"
+    }
+  ]
+}

@@ -26,8 +26,8 @@ sourceSets.main.resources {
 }
 
 repositories {
-    maven("https://maven.createmod.net") // Create, Ponder, Flywheel
-    maven("https://maven.ithundxr.dev/mirror") // Registrate
+    maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
+    maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
 }
 
 base {
@@ -127,7 +127,8 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 
-    
+    implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
 
 
 }

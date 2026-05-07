@@ -2,8 +2,14 @@
   "item.sweettooth.powder_sugar": "Confectioner's Sugar",
   "item.sweettooth.wax_paper": "Wax Paper",
   "item.sweettooth.citric_acid": "Citric Acid",
+  "item.sweettooth.caramel_bucket" : "Caramel Bucket",
+  "item.sweettooth.caramel" : "Caramel",
+  "item.sweettooth.wrapped_caramel": "Wrapped Caramel",
 
   "block.sweettooth.sugar_cube": "Sugar Cube",
+  "block.sweettooth.liquid_caramel": "Caramel",
+
+  "fluid.sweettooth.caramel": "Caramel",
 
   "creativetab.sweettooth.sweet_tooth_tab": "Create: Sweet Tooth",
 

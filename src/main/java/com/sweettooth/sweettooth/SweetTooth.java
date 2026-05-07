@@ -1,8 +1,11 @@
 package com.sweettooth.sweettooth;
 
 import com.sweettooth.sweettooth.block.ModBlocks;
+import com.sweettooth.sweettooth.block.ModFluids;
 import com.sweettooth.sweettooth.item.ModCreativeModeTabs;
 import com.sweettooth.sweettooth.item.ModItems;
+import com.sweettooth.sweettooth.sound.ModSounds;
+import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -58,6 +61,10 @@ public class SweetTooth {
         ModBlocks.register(modEventBus);
         // Register the creative mod tabs
         ModCreativeModeTabs.register(modEventBus);
+        // Register the fluids
+        ModFluids.register(modEventBus);
+        // Register the sounds
+        ModSounds.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -91,5 +98,8 @@ public class SweetTooth {
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
         // Do something when the server starts
+    }
+    public static ResourceLocation resourceLocation(String path) {
+        return ResourceLocation.fromNamespaceAndPath(MODID, path);
     }
 }

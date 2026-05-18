@@ -2,6 +2,7 @@ package com.sweettooth.sweettooth.item;
 
 import com.sweettooth.sweettooth.SweetTooth;
 import com.sweettooth.sweettooth.item.custom.WrappedCandyItem;
+import net.minecraft.world.item.ChorusFruitItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -26,6 +27,9 @@ public class ModItems {
     public static final DeferredItem<WrappedCandyItem> WRAPPED_CARAMEL = ITEMS.register("wrapped_caramel",
             () -> new WrappedCandyItem(new Item.Properties(), CARAMEL.get())
     );
+    public static final DeferredItem<ChorusFruitItem> CARAMEL_CHORUS = ITEMS.register("caramel_chorus",
+            () -> new ChorusFruitItem(new Item.Properties().food(ModFoodProperties.CANDIED_FRUIT))
+            );
 
 
     public static void register(IEventBus eventBus) {
